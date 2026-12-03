@@ -26,7 +26,8 @@
     <div class="shell masthead">
       <a class="wordmark" href="#main" aria-label="紙櫻漫畫首页"><span>紙櫻</span><span>ChickenComic</span></a>
       <nav aria-label="页面导航">
-        <a href="#reading">阅读体验</a>
+        <a href="#route">阅读流程</a>
+        <a href="#reading">昼夜截图</a>
         <a href="#setup">本地运行</a>
         <a href="https://github.com/HuaHua-Technophile/ChickenComic">GitHub</a>
       </nav>
@@ -43,8 +44,9 @@
         <p class="hero-description">从找漫画、选章节，到沿长页读下去。紙櫻漫畫把这一程做成了适合手机浏览器的单页应用。</p>
         <div class="actions">
           <a class="button button-primary" href="https://github.com/HuaHua-Technophile/ChickenComic">查看源码</a>
-          <a class="button button-secondary" href="#reading">了解阅读体验</a>
+          <a class="button button-secondary" href="#route">看阅读流程</a>
         </div>
+        <p class="hero-note">这里展示项目和旧版界面。本地运行时，书目与章节依赖第三方接口。</p>
       </div>
       <figure class="hero-image">
         <img src="assets/hero.webp" alt="紫蓝色灯下的空白漫画分镜本、粉色纸片与樱花" width="1440" height="960" fetchpriority="high">
@@ -52,7 +54,7 @@
       </figure>
     </section>
 
-    <section class="shell route" aria-labelledby="route-title">
+    <section class="shell route" id="route" aria-labelledby="route-title">
       <div class="section-head">
         <h2 id="route-title">挑一本，读一话</h2>
         <p>浏览、作品详情和阅读分别有自己的页面，手机上可以一路看下去。</p>
@@ -80,7 +82,7 @@
       <div class="reading-inner shell">
         <div class="reading-text">
           <h2 id="reading-title">一张纸，两种光</h2>
-          <p>夜间用深蓝、深紫，日间换成浅粉和浅蓝。两张图来自原 README 的设置页，记录了较早版本的界面。</p>
+          <p>夜间用深蓝、深紫，日间换成浅粉和浅蓝。两张图来自<a href="https://github.com/HuaHua-Technophile/ChickenComic/blob/f17e0f0e47bd76484962e8bfc5bc602994cd3987/README.md">旧版 README</a>的设置页，记录了较早版本的界面。</p>
           <a href="https://github.com/HuaHua-Technophile/ChickenComic/blob/main/src/stores/theme.ts">查看主题状态实现</a>
         </div>
         <fieldset class="palette-picker">
