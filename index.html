@@ -2,10 +2,39 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
+  <meta name="darkreader-lock">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#ffffff">
+  <script>
+    (() => {
+      const key = 'appearance:' + location.pathname.replace(/index[.]html$/, '');
+      const media = matchMedia('(prefers-color-scheme: dark)');
+      let mode;
+      try { mode = localStorage.getItem(key); } catch {}
+      if (!['light', 'dark'].includes(mode)) mode = 'auto';
+      function apply() {
+        const dark = mode === 'auto' ? media.matches : mode === 'dark';
+        document.documentElement.dataset.scheme = dark ? 'dark' : 'light';
+        document.querySelector('meta[name=color-scheme]').content = dark ? 'dark' : 'only light';
+        document.querySelector('meta[name=theme-color]').content = dark ? '#151719' : '#ffffff';
+      }
+      apply();
+      media.addEventListener('change', apply);
+      document.addEventListener('DOMContentLoaded', () => {
+        const select = document.getElementById('appearance');
+        select.value = mode;
+        select.hidden = false;
+        select.addEventListener('change', () => {
+          mode = select.value;
+          try { localStorage.setItem(key, mode); } catch {}
+          apply();
+        });
+      });
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>紙櫻漫畫 ChickenComic · 移动端漫画阅读前端</title>
   <meta name="description" content="紙櫻漫畫是一个为手机浏览器设计的 Vue 3 漫画阅读前端。了解深浅主题、章节浏览、长页滚动与本地运行方式。">
-  <meta name="theme-color" content="#f7f1ec">
   <link rel="canonical" href="https://huahua-technophile.github.io/ChickenComic/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
@@ -18,7 +47,7 @@
   <meta property="og:image:alt" content="深色阅读桌上的空白分镜本、粉色纸片和一枝樱花">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/site-icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=scheme1">
 </head>
 <body>
   <a class="skip" href="#main">跳到主要内容</a>
@@ -30,6 +59,7 @@
         <a href="#reading">昼夜截图</a>
         <a href="#setup">本地运行</a>
         <a href="https://github.com/HuaHua-Technophile/ChickenComic">GitHub</a>
+        <select hidden id="appearance" aria-label="配色"><option value="auto">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option></select>
       </nav>
     </div>
   </header>
