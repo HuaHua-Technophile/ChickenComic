@@ -1,4 +1,4 @@
-[![紙櫻漫畫项目封面。空白分格纸、櫻花与紫色霓虹。](docs/showcase/banner.webp)](https://huahua-technophile.github.io/ChickenComic/)
+[![紙櫻漫畫项目封面。空白分格纸、櫻花与紫色霓虹。](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ChickenComic@main/docs/showcase/banner.webp)](https://huahua-technophile.github.io/ChickenComic/)
 
 <h1 align="center"><a name="紙櫻漫畫-chickencomic"></a><a name="-紙櫻漫畫-chickencomic"></a>🌸 紙櫻漫畫 ChickenComic</h1>
 
