@@ -1,8 +1,15 @@
-<a name="紙櫻漫畫-chickencomic"></a>
-
-# 🌸 紙櫻漫畫 ChickenComic
-
 [![紙櫻漫畫项目封面。空白分格纸、櫻花与紫色霓虹。](docs/showcase/banner.webp)](https://huahua-technophile.github.io/ChickenComic/)
+
+<h1 align="center"><a name="紙櫻漫畫-chickencomic"></a><a name="-紙櫻漫畫-chickencomic"></a>🌸 紙櫻漫畫 ChickenComic</h1>
+
+<div align="center">
+  <a href="#guide-4"><img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-6252ac?style=flat-square"></a>
+  <a href="#guide-5"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-087c90?style=flat-square"></a>
+  <a href="#guide-3"><img alt="漫画阅读器" src="https://img.shields.io/badge/%E6%BC%AB%E7%94%BB%E9%98%85%E8%AF%BB%E5%99%A8-7250bd?style=flat-square"></a>
+</div>
+
+<table>
+<tr><td>
 
 > 霓虹就像紙上綻放的櫻花，觸手可得。
 
@@ -12,6 +19,9 @@
   <a href="#昼夜两套界面"><strong>主题对照</strong></a> · <a href="#从找作品到读一话">试读一话</a><br>
   <a href="#在本机打开">本机调试</a> · <a href="https://huahua-technophile.github.io/ChickenComic/">项目介绍</a>
 </p>
+
+</td></tr>
+</table>
 
 <a name="昼夜两套界面"></a>
 
@@ -37,6 +47,8 @@
 
 <a name="阅读页上哪些地方可以调"></a>
 
+<a name="guide-3"></a>
+
 ## 🎛️ 阅读页上哪些地方可以调
 
 先从作品页进入有内容的一话，再打开阅读设置。仓库里的两张昼夜图是历史设置页，适合看主题和控件。实际的阅读区域、章节列表和手势则在对应组件里。
@@ -50,6 +62,8 @@
 两张设置截图避开作品画面，因此可以对照界面而不必加载第三方漫画。如果作品或章节列表为空，请先看[数据从哪里来](#数据从哪里来)的排查顺序。
 
 <a name="在本机打开"></a>
+
+<a name="guide-4"></a>
 
 ## 🛠️ 在本机打开
 
@@ -73,6 +87,8 @@ npm run dev -- --host 127.0.0.1
 如果本地页面能打开，但列表、章节或图片没有载入，可在浏览器开发者工具的「网络」面板查看失败的请求，先确认是书目数据还是图片地址加载失败。若终端在构建阶段报 `TS6504`，则按上面的命令单独打包前端。
 
 <a name="源码入口"></a>
+
+<a name="guide-5"></a>
 
 ## 📂 源码入口
 
