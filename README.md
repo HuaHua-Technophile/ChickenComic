@@ -1,4 +1,8 @@
+<div align="center">
+
 [![紙櫻漫畫项目封面。空白分格纸、櫻花与紫色霓虹。](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ChickenComic@main/docs/showcase/banner.webp)](https://huahua-technophile.github.io/ChickenComic/)
+
+</div>
 
 <h1 align="center"><a name="紙櫻漫畫-chickencomic"></a><a name="-紙櫻漫畫-chickencomic"></a>🌸 紙櫻漫畫 ChickenComic</h1>
 
@@ -8,20 +12,22 @@
   <a href="#guide-3"><img alt="漫画阅读器" src="https://img.shields.io/badge/%E6%BC%AB%E7%94%BB%E9%98%85%E8%AF%BB%E5%99%A8-7250bd?style=flat-square"></a>
 </div>
 
-<table>
-<tr><td>
+<div align="center">
 
-> 霓虹就像紙上綻放的櫻花，觸手可得。
+*霓虹就像紙上綻放的櫻花，觸手可得。*
+
+</div>
+
+<div align="center">
 
 紙櫻漫畫是一个面向手机浏览器的漫画阅读前端。可以从首页、分类、排行或搜索找到作品，打开封面查看章节，再进入纵向阅读页。阅读时可以单独调节页面亮度。
+
+</div>
 
 <p align="center">
   <a href="#昼夜两套界面"><strong>主题对照</strong></a> · <a href="#从找作品到读一话">试读一话</a><br>
   <a href="#在本机打开">本机调试</a> · <a href="https://huahua-technophile.github.io/ChickenComic/">项目介绍</a>
 </p>
-
-</td></tr>
-</table>
 
 <a name="昼夜两套界面"></a>
 
@@ -29,9 +35,17 @@
 
 下面是[旧版 README](https://github.com/HuaHua-Technophile/ChickenComic/blob/f17e0f0e47bd76484962e8bfc5bc602994cd3987/README.md)里的两张设置页截图。暗色用深蓝和深紫，亮色换成浅粉与浅蓝。上方封面是为项目介绍生成的插图。
 
-[![同一版的设置页对照。左为深蓝、深紫界面，右为浅粉、浅蓝界面。](docs/showcase/themes-side-by-side.jpg)](docs/showcase/themes-side-by-side.jpg)
+<div align="center">
 
-查看原尺寸：[暗色设置页](docs/showcase/settings-dark.webp) · [亮色设置页](docs/showcase/settings-light.webp)
+[![同一版的设置页对照。左为深蓝、深紫界面，右为浅粉、浅蓝界面。](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ChickenComic@main/docs/showcase/themes-side-by-side.jpg)](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ChickenComic@main/docs/showcase/themes-side-by-side.jpg)
+
+</div>
+
+<div align="center">
+
+查看原尺寸：[暗色设置页](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ChickenComic@main/docs/showcase/settings-dark.webp) · [亮色设置页](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ChickenComic@main/docs/showcase/settings-light.webp)
+
+</div>
 
 <a name="从找作品到读一话"></a>
 
@@ -96,4 +110,3 @@ npm run dev -- --host 127.0.0.1
 - [`src/views/comicCover.vue`](src/views/comicCover.vue) 是作品详情和选章页。
 - [`src/views/ContentView.vue`](src/views/ContentView.vue) 实现阅读手势、自动滚动、章节切换和亮度蒙版。
 - [`src/stores/theme.ts`](src/stores/theme.ts) 管理亮暗主题，[`src/router/index.ts`](src/router/index.ts) 定义应用路由。
-
